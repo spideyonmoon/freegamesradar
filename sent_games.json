@@ -2341,70 +2341,70 @@
   },
   "3853": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Score Mark of the Deep for free on Epic Games Store! Mark of the Deep is a pirate-themed adventure game with elements from Metroidvania and Souls-Like games.",
-    "ends": "2026-11-26 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6aff1d0e4942d.jpg",
-    "platforms": "PC, Epic Games Store",
-    "ratings": {
-     "genres": [
-      "Action",
-      "Adventure",
-      "Indie"
-     ],
-     "metacritic": 81,
-     "name": "Mark of the Deep",
-     "released": "Jan 24, 2025",
-     "steam_label": "Very Positive",
-     "steam_pct": 81,
-     "steam_reviews": 248,
-     "url": "https://store.steampowered.com/app/1933370/"
-    },
-    "title": "Mark of the Deep (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/mark-of-the-deep-epic-games-giveaway",
-    "verdict": "Worth: 8/10 Claim it now\nMark of the Deep is a pirate-themed adventure blending Metroidvania and Souls-like elements. Fans of challenging action and exploration will enjoy this journey. It holds an 81 percent positive rating on Steam and an 81 on Metacritic, making it a great free addition to your library.",
-    "worth": "$19.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 395,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3854": {
+   "attempts": 1,
+   "expired": true,
+   "pending": [],
+   "posts": []
+  },
+  "3857": {
    "attempts": 1,
    "expired": false,
    "pending": [],
    "post": {
-    "description": "Chants of Sennaar (Mobile version) is free until November 26 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
-    "ends": "2026-11-26 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6aff20a09cb65.jpg",
+    "description": "The mountain awaits you! Claim Bread and Fred for free via Epic Games Store! Bread and Fred is a cute 2d co-op platformer where two players must cooperate to climb to the top of a snowy mountain.",
+    "ends": "2026-12-03 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b0857f437cbd.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": null,
+    "title": "Bread and Fred (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/bread-and-fred-epic-games-giveaway",
+    "verdict": "Worth: 8/10 Claim with a friend\nBread and Fred is a cute 2D co-op platformer where two players must cooperate to climb a snowy mountain. It is best enjoyed with a friend due to the required teamwork. The verdict is based on the description only since no ratings were provided.",
+    "worth": "$14.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 397,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3858": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "A Tiny Sticker Tale (Mobile version) is free until December 3 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
+    "ends": "2026-12-03 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b085c2f77be3.jpg",
     "platforms": "Android, iOS",
     "ratings": {
      "genres": [
       "Adventure",
       "Indie"
      ],
-     "name": "Lonesome Village",
-     "released": "Nov 1, 2022",
-     "steam_label": "Mostly Positive",
-     "steam_pct": 76,
-     "steam_reviews": 205,
-     "url": "https://store.steampowered.com/app/1418360/"
+     "metacritic": 78,
+     "name": "A Tiny Sticker Tale",
+     "released": "Oct 4, 2023",
+     "steam_label": "Very Positive",
+     "steam_pct": 98,
+     "steam_reviews": 405,
+     "url": "https://store.steampowered.com/app/2322180/"
     },
-    "title": "Lonesome Village (Mobile) Giveaway",
-    "url": "https://www.gamerpower.com/open/lonesome-village-mobile-giveaway",
-    "verdict": "Worth: 7/10 - Solid puzzle adventure\nThis indie adventure blends cozy exploration with puzzle-solving in a charming village setting. It features a mostly positive Steam rating of 76 percent from over 200 reviews, indicating a generally enjoyable experience for fans of the genre. Since it is currently free on mobile, it is definitely worth your time to check out.",
-    "worth": "$4.99"
+    "title": "A Tiny Sticker Tale (Mobile) Giveaway",
+    "url": "https://www.gamerpower.com/open/a-tiny-sticker-tale-mobile-giveaway",
+    "verdict": "Worth: 8/10 - Highly rated cozy adventure\nThis indie adventure lets you take the world and use it as stickers to solve puzzles. It features a stellar 98 percent positive Steam rating and a 78 Metacritic score, making it a great time investment for fans of relaxing puzzle games.",
+    "worth": "$3.99"
    },
    "posts": [
     {
      "chat": "@freegamesradarhq",
-     "message_id": 396,
+     "message_id": 398,
      "mode": "rich"
     }
    ]
