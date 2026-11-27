@@ -252,6 +252,41 @@
    "pending": [],
    "posts": []
   },
+  "3334": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.",
+    "ends": null,
+    "image": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
+    "platforms": "PC, DRM-Free",
+    "ratings": {
+     "genres": [
+      "Adventure",
+      "Casual",
+      "Indie"
+     ],
+     "name": "Mysterious House",
+     "released": "Dec 27, 2021",
+     "steam_label": "Mixed",
+     "steam_pct": 69,
+     "steam_reviews": 13,
+     "url": "https://store.steampowered.com/app/1848150/"
+    },
+    "title": "Mysterious House (IndieGala) Giveaway",
+    "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
+    "verdict": "Worth: 3/10 Only if curious\nMysterious House is a 2D indie platformer with challenging puzzles and obstacles. It will appeal to players who enjoy low-stakes casual puzzle platformers. The verdict is based on mixed Steam reviews with a 69 percent approval rating from a small number of players and the provided description.",
+    "worth": "$0.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 401,
+     "mode": "rich"
+    }
+   ]
+  },
   "3338": {
    "attempts": 0,
    "expired": false,
