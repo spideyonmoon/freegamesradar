@@ -2409,6 +2409,52 @@
     }
    ]
   },
+  "3859": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Claim your free Vertical Drop Heroes HD Steam key via Fanatical and keep this Steam game forever! Vertical Drop Heroes is a 2d procedural platformer RPG with roguelike elements. Don´t miss it!",
+    "ends": "2026-11-28 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b0967296e680.jpg",
+    "platforms": "PC, Steam",
+    "ratings": null,
+    "title": "Vertical Drop Heroes HD Steam Key Giveaway",
+    "url": "https://www.gamerpower.com/open/vertical-drop-heroes-hd-steam-key-giveaway",
+    "verdict": "Worth: 7/10 - Worth a look\nVertical Drop Heroes HD is a 2D procedural platformer RPG with roguelike elements where you fall through levels and fight enemies. Fans of procedural platformers and light RPGs will enjoy checking this out. Since there are no user ratings available, this verdict is based on the description only.",
+    "worth": "$6.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 399,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3860": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Download Dead Age 2 for free via GOG! Dead Age 2 is a fun indie survival RPG with rogue-like features, fast-paced turn-based combat and survival all in one.",
+    "ends": "2026-11-30 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b0969de22e37.jpg",
+    "platforms": "PC, GOG, DRM-Free",
+    "ratings": null,
+    "title": "Dead Age 2 (GOG) Giveaway",
+    "url": "https://www.gamerpower.com/open/dead-age-2-gog-giveaway",
+    "verdict": "Worth: 7/10 - Worth a look\nDead Age 2 is an indie survival RPG featuring rogue-like elements and fast-paced turn-based combat. Fans of zombie survival and strategic combat will enjoy this DRM-free GOG release. This verdict is based on the description only as there are no ratings provided.",
+    "worth": "$17.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 400,
+     "mode": "rich"
+    }
+   ]
+  },
   "392": {
    "attempts": 0,
    "expired": false,
