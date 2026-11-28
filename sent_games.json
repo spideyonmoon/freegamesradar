@@ -2490,6 +2490,98 @@
     }
    ]
   },
+  "3861": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
+    "ends": "2026-12-31 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
+    "platforms": "PC, Itch.io",
+    "ratings": {
+     "genres": [
+      "Indie"
+     ],
+     "name": "Rulebound",
+     "released": "Nov 10, 2026",
+     "steam_label": null,
+     "steam_pct": 100,
+     "steam_reviews": 7,
+     "url": "https://store.steampowered.com/app/5057050/"
+    },
+    "title": "Rulebound (itch.io) Giveaway",
+    "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
+    "verdict": "Worth: 6/10 Worth a look\nThis is a 3D surreal incremental indie game where survival depends on split attention. It has a tiny sample of 7 Steam reviews with a 100 percent positive rating, though this verdict is largely based on the description since review volume is so low. Fans of experimental incremental games may want to spend the time claiming it.",
+    "worth": "$6.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 402,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3862": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Download Ba Bị for free on itch.io! Ba Bị 3D is a puzzle game based on Vietnamese folklore.",
+    "ends": "2026-12-04 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b0a1024d09c7.jpg",
+    "platforms": "PC, Itch.io",
+    "ratings": null,
+    "title": "Ba Bị (itch.io) Giveaway",
+    "url": "https://www.gamerpower.com/open/n-a",
+    "verdict": "Worth: 6/10 Worth a look\nBa Bị is a 3D puzzle game based on Vietnamese folklore, available for free on itch.io. Fans of cultural mythology and indie puzzle experiences will enjoy checking this out. Since there are no ratings, this verdict is based on the description only.",
+    "worth": "$4.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 403,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3863": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
+    "ends": "2026-12-06 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
+    "platforms": "PC, Itch.io, DRM-Free",
+    "ratings": {
+     "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie"
+     ],
+     "name": "Lonely in the Winter",
+     "released": "Feb 15, 2018",
+     "steam_label": "Positive",
+     "steam_pct": 90,
+     "steam_reviews": 42,
+     "url": "https://store.steampowered.com/app/790290/"
+    },
+    "title": "Lonely in the Winter (itch.io) Giveaway",
+    "url": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway",
+    "verdict": "Worth: 6/10. Worth a look.\nThis is a small 2D casual RPG adventure game for PC on itch.io. It holds a 90 percent positive rating on Steam based on 42 reviews, making it a decent quick experience for fans of indie RPGs. The verdict is based on the provided description and ratings.",
+    "worth": "$2.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 404,
+     "mode": "rich"
+    }
+   ]
+  },
   "392": {
    "attempts": 0,
    "expired": false,
