@@ -2582,6 +2582,29 @@
     }
    ]
   },
+  "3865": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Claim OUTBREAK BREAKER for free via itch.io! OUTBREAK BREAKER is a 3D action survival game.",
+    "ends": "2026-12-02 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b0c6dc1bd9f4.jpg",
+    "platforms": "PC, Itch.io, DRM-Free",
+    "ratings": null,
+    "title": "OUTBREAK BREAKER (itch.io) Giveaway",
+    "url": "https://www.gamerpower.com/open/outbreak-breaker-itch-io-giveaway",
+    "verdict": "Worth: 5/10 - Only if curious\nThis is a 3D action survival game available for free on itch.io. Since there are no ratings provided, this verdict is based on the description only. It is worth a look for fans of indie survival games who want to try something new without spending money.",
+    "worth": "$3.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 405,
+     "mode": "rich"
+    }
+   ]
+  },
   "392": {
    "attempts": 0,
    "expired": false,
