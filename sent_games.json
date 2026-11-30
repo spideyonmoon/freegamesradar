@@ -2446,26 +2446,9 @@
   },
   "3859": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Claim your free Vertical Drop Heroes HD Steam key via Fanatical and keep this Steam game forever! Vertical Drop Heroes is a 2d procedural platformer RPG with roguelike elements. Don´t miss it!",
-    "ends": "2026-11-28 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b0967296e680.jpg",
-    "platforms": "PC, Steam",
-    "ratings": null,
-    "title": "Vertical Drop Heroes HD Steam Key Giveaway",
-    "url": "https://www.gamerpower.com/open/vertical-drop-heroes-hd-steam-key-giveaway",
-    "verdict": "Worth: 7/10 - Worth a look\nVertical Drop Heroes HD is a 2D procedural platformer RPG with roguelike elements where you fall through levels and fight enemies. Fans of procedural platformers and light RPGs will enjoy checking this out. Since there are no user ratings available, this verdict is based on the description only.",
-    "worth": "$6.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 399,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3860": {
    "attempts": 1,
