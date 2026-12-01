@@ -2452,26 +2452,9 @@
   },
   "3860": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Download Dead Age 2 for free via GOG! Dead Age 2 is a fun indie survival RPG with rogue-like features, fast-paced turn-based combat and survival all in one.",
-    "ends": "2026-11-30 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b0969de22e37.jpg",
-    "platforms": "PC, GOG, DRM-Free",
-    "ratings": null,
-    "title": "Dead Age 2 (GOG) Giveaway",
-    "url": "https://www.gamerpower.com/open/dead-age-2-gog-giveaway",
-    "verdict": "Worth: 7/10 - Worth a look\nDead Age 2 is an indie survival RPG featuring rogue-like elements and fast-paced turn-based combat. Fans of zombie survival and strategic combat will enjoy this DRM-free GOG release. This verdict is based on the description only as there are no ratings provided.",
-    "worth": "$17.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 400,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3861": {
    "attempts": 1,
