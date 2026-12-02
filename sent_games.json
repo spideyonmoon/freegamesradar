@@ -2571,6 +2571,41 @@
     }
    ]
   },
+  "3866": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Claim  Overclocked: A History of Violence for free via GOG! Overclocked: A History of Violence is a 3d point and click adventure game with a cinematic atmosphere.",
+    "ends": "2026-12-05 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b1025ea2cb90.jpg",
+    "platforms": "PC, GOG, DRM-Free",
+    "ratings": {
+     "genres": [
+      "Adventure",
+      "Indie"
+     ],
+     "metacritic": 70,
+     "name": "Overclocked: A History of Violence",
+     "released": "Apr 3, 2015",
+     "steam_label": "Mostly Positive",
+     "steam_pct": 75,
+     "steam_reviews": 108,
+     "url": "https://store.steampowered.com/app/339850/"
+    },
+    "title": "Overclocked: A History of Violence (GOG) Giveaway",
+    "url": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
+    "verdict": "Worth: 6/10 Worth a look\nThis is a 3D point-and-click adventure game with a cinematic atmosphere, best suited for fans of mystery and suspense. It holds a 75 percent positive rating on Steam and a 74 on Metacritic. Since it costs nothing, it is worth your time if you enjoy narrative-driven thrillers.",
+    "worth": "$14.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 406,
+     "mode": "rich"
+    }
+   ]
+  },
   "392": {
    "attempts": 0,
    "expired": false,
