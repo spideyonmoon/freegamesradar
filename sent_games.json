@@ -2353,26 +2353,9 @@
   },
   "3852": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Score Contractor: The Clean Up Part 2 for free via Epic Games Store! Take control of a powerful loader and clear construction sites filled with rubble, broken concrete, and debris.",
-    "ends": "2026-12-02 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6afc554f06761.jpg",
-    "platforms": "PC, Epic Games Store",
-    "ratings": null,
-    "title": "Contractor: The Clean Up Part 2 (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/contractor-the-clean-up-part-2-epic-games-giveaway",
-    "verdict": "Worth: 4/10 Only if curious\nThis is a niche construction site cleanup simulator where you operate a loader to clear rubble and debris. The verdict is based on the description only as there are no ratings available. It may appeal to fans of casual cleanup games, but the low normal price suggests a very modest experience.",
-    "worth": "$4.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 394,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3853": {
    "attempts": 1,
@@ -2388,61 +2371,15 @@
   },
   "3857": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "The mountain awaits you! Claim Bread and Fred for free via Epic Games Store! Bread and Fred is a cute 2d co-op platformer where two players must cooperate to climb to the top of a snowy mountain.",
-    "ends": "2026-12-03 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b0857f437cbd.jpg",
-    "platforms": "PC, Epic Games Store",
-    "ratings": null,
-    "title": "Bread and Fred (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/bread-and-fred-epic-games-giveaway",
-    "verdict": "Worth: 8/10 Claim with a friend\nBread and Fred is a cute 2D co-op platformer where two players must cooperate to climb a snowy mountain. It is best enjoyed with a friend due to the required teamwork. The verdict is based on the description only since no ratings were provided.",
-    "worth": "$14.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 397,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3858": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "A Tiny Sticker Tale (Mobile version) is free until December 3 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
-    "ends": "2026-12-03 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b085c2f77be3.jpg",
-    "platforms": "Android, iOS",
-    "ratings": {
-     "genres": [
-      "Adventure",
-      "Indie"
-     ],
-     "metacritic": 78,
-     "name": "A Tiny Sticker Tale",
-     "released": "Oct 4, 2023",
-     "steam_label": "Very Positive",
-     "steam_pct": 98,
-     "steam_reviews": 405,
-     "url": "https://store.steampowered.com/app/2322180/"
-    },
-    "title": "A Tiny Sticker Tale (Mobile) Giveaway",
-    "url": "https://www.gamerpower.com/open/a-tiny-sticker-tale-mobile-giveaway",
-    "verdict": "Worth: 8/10 - Highly rated cozy adventure\nThis indie adventure lets you take the world and use it as stickers to solve puzzles. It features a stellar 98 percent positive Steam rating and a 78 Metacritic score, making it a great time investment for fans of relaxing puzzle games.",
-    "worth": "$3.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 398,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3859": {
    "attempts": 1,
@@ -2550,26 +2487,9 @@
   },
   "3865": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Claim OUTBREAK BREAKER for free via itch.io! OUTBREAK BREAKER is a 3D action survival game.",
-    "ends": "2026-12-02 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b0c6dc1bd9f4.jpg",
-    "platforms": "PC, Itch.io, DRM-Free",
-    "ratings": null,
-    "title": "OUTBREAK BREAKER (itch.io) Giveaway",
-    "url": "https://www.gamerpower.com/open/outbreak-breaker-itch-io-giveaway",
-    "verdict": "Worth: 5/10 - Only if curious\nThis is a 3D action survival game available for free on itch.io. Since there are no ratings provided, this verdict is based on the description only. It is worth a look for fans of indie survival games who want to try something new without spending money.",
-    "worth": "$3.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 405,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3866": {
    "attempts": 1,
@@ -2602,6 +2522,63 @@
     {
      "chat": "@freegamesradarhq",
      "message_id": 406,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3869": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Grab Strange Antiquities for free on the Epic Games Store this week! A cozy 2D simulation game where you become the custodian of a shop filled with mysterious antiquities. Don't miss it!",
+    "ends": "2026-12-10 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": {
+     "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Simulation"
+     ],
+     "metacritic": 81,
+     "name": "Strange Antiquities",
+     "released": "Sep 17, 2025",
+     "url": "https://store.steampowered.com/app/2885870/"
+    },
+    "title": "Strange Antiquities (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
+    "verdict": "Worth: 8/10. Great cozy game.\nA cozy 2D simulation game where you manage a shop of mysterious antiquities. Fans of casual indie adventures and shop sims will enjoy this relaxing experience. It holds a strong 81 Metacritic score, making it well worth your time.",
+    "worth": "$17.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 407,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3870": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Hidden around the World (Mobile version) is free until December 10 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
+    "ends": "2026-12-10 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b119473de1d9.jpg",
+    "platforms": "Android, iOS",
+    "ratings": null,
+    "title": "Hidden around the World (Mobile) Giveaway",
+    "url": "https://www.gamerpower.com/open/hidden-around-the-world-mobile-giveaway",
+    "verdict": "Worth: 5/10 Only if curious\nThis mobile hidden object game normally costs $2.99 and is free on the Epic Games Store app until December 10. You will search for items across various global locations. Since there are no ratings available, this verdict is based on the description only and whether you enjoy casual puzzle games.",
+    "worth": "$2.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 408,
      "mode": "rich"
     }
    ]
