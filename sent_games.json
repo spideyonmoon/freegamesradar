@@ -2428,26 +2428,9 @@
   },
   "3862": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Download Ba Bị for free on itch.io! Ba Bị 3D is a puzzle game based on Vietnamese folklore.",
-    "ends": "2026-12-04 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b0a1024d09c7.jpg",
-    "platforms": "PC, Itch.io",
-    "ratings": null,
-    "title": "Ba Bị (itch.io) Giveaway",
-    "url": "https://www.gamerpower.com/open/n-a",
-    "verdict": "Worth: 6/10 Worth a look\nBa Bị is a 3D puzzle game based on Vietnamese folklore, available for free on itch.io. Fans of cultural mythology and indie puzzle experiences will enjoy checking this out. Since there are no ratings, this verdict is based on the description only.",
-    "worth": "$4.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 403,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3863": {
    "attempts": 1,
@@ -2493,38 +2476,9 @@
   },
   "3866": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Claim  Overclocked: A History of Violence for free via GOG! Overclocked: A History of Violence is a 3d point and click adventure game with a cinematic atmosphere.",
-    "ends": "2026-12-05 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b1025ea2cb90.jpg",
-    "platforms": "PC, GOG, DRM-Free",
-    "ratings": {
-     "genres": [
-      "Adventure",
-      "Indie"
-     ],
-     "metacritic": 70,
-     "name": "Overclocked: A History of Violence",
-     "released": "Apr 3, 2015",
-     "steam_label": "Mostly Positive",
-     "steam_pct": 75,
-     "steam_reviews": 108,
-     "url": "https://store.steampowered.com/app/339850/"
-    },
-    "title": "Overclocked: A History of Violence (GOG) Giveaway",
-    "url": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
-    "verdict": "Worth: 6/10 Worth a look\nThis is a 3D point-and-click adventure game with a cinematic atmosphere, best suited for fans of mystery and suspense. It holds a 75 percent positive rating on Steam and a 74 on Metacritic. Since it costs nothing, it is worth your time if you enjoy narrative-driven thrillers.",
-    "worth": "$14.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 406,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3869": {
    "attempts": 1,
