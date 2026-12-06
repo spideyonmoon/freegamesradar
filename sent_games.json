@@ -2434,39 +2434,9 @@
   },
   "3863": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Claim Lonely in the Winter for free via itch.io! Lonely in the Winter is a small 2d rpg game with casual gameplay.",
-    "ends": "2026-12-06 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b0a113ba497d.jpg",
-    "platforms": "PC, Itch.io, DRM-Free",
-    "ratings": {
-     "genres": [
-      "Action",
-      "Adventure",
-      "Casual",
-      "Indie"
-     ],
-     "name": "Lonely in the Winter",
-     "released": "Feb 15, 2018",
-     "steam_label": "Positive",
-     "steam_pct": 90,
-     "steam_reviews": 42,
-     "url": "https://store.steampowered.com/app/790290/"
-    },
-    "title": "Lonely in the Winter (itch.io) Giveaway",
-    "url": "https://www.gamerpower.com/open/lonely-in-the-winter-itch-io-giveaway",
-    "verdict": "Worth: 6/10. Worth a look.\nThis is a small 2D casual RPG adventure game for PC on itch.io. It holds a 90 percent positive rating on Steam based on 42 reviews, making it a decent quick experience for fans of indie RPGs. The verdict is based on the provided description and ratings.",
-    "worth": "$2.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 404,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3865": {
    "attempts": 1,
