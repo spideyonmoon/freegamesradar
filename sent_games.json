@@ -2507,6 +2507,52 @@
     }
    ]
   },
+  "3873": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter.",
+    "ends": "2026-12-14 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": null,
+    "title": "Julai (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
+    "verdict": "Worth: 5/10 - Only if curious\nJulai is an indie 3d sci-fi shooter available on the Epic Games Store. Since there are no user or critic ratings available, this verdict is based on the description only. It might be worth a look for fans of indie sci-fi shooters who want a quick, zero-cost action fix.",
+    "worth": "$8.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 409,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3874": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Download Zi for free on Epic Games Store! Zi is a 3d casual battle tank shooter with physics and a map editor.",
+    "ends": "2026-12-14 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": null,
+    "title": "Zi (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
+    "verdict": "Worth: 5/10 - Only if curious\nThis is a 3D casual battle tank shooter featuring physics and a map editor. Fans of simple arcade tank combat and custom map creation might want to check it out. There are no user ratings available, so this verdict is based on the description only.",
+    "worth": "$8.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 410,
+     "mode": "rich"
+    }
+   ]
+  },
   "392": {
    "attempts": 0,
    "expired": false,
