@@ -6,6 +6,40 @@
    "pending": [],
    "posts": []
   },
+  "1302": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
+    "ends": "2026-12-11 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/61b24798b4c85.jpg",
+    "platforms": "PC, Steam",
+    "ratings": {
+     "genres": [
+      "Action"
+     ],
+     "metacritic": 79,
+     "name": "Call of Juarez: Gunslinger",
+     "released": "May 22, 2013",
+     "steam_label": "Overwhelmingly Positive",
+     "steam_pct": 95,
+     "steam_reviews": 21190,
+     "url": "https://store.steampowered.com/app/204450/"
+    },
+    "title": "Call of Juarez: Gunslinger (Steam) Giveaway",
+    "url": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
+    "verdict": "Worth: 9/10 Absolute must play\nThis is a fast-paced arcade shooter set in stunning Western landscapes with intense action. Fans of stylish first-person action will love it. With a 79 Metacritic score and an Overwhelmingly Positive 95 percent rating across over 21,000 Steam reviews, it is definitely worth your time.",
+    "worth": "$14.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 411,
+     "mode": "rich"
+    }
+   ]
+  },
   "1329": {
    "attempts": 0,
    "expired": false,
@@ -2549,6 +2583,75 @@
     {
      "chat": "@freegamesradarhq",
      "message_id": 410,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3876": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Download Wondering Heart for free via Epic Games Store! Wondering Heart is a 2d casual picture puzzle game with 21 illustrated scenes, Check it out!",
+    "ends": "2027-01-09 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": null,
+    "title": "Wondering Heart (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
+    "verdict": "Worth: 5/10 Only if curious\nThis is a 2D casual picture puzzle game featuring 21 illustrated scenes. It is best suited for players looking for a very simple, relaxing puzzle experience. With no rating data available, this verdict is based entirely on the store description.",
+    "worth": "$4.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 412,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3877": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Claim PInlody Midnight Gold for free on Epic Games Store! PInlody Midnight Gold is a 2d pinball game.",
+    "ends": "2027-01-09 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": null,
+    "title": "PInlody Midnight Gold (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
+    "verdict": "Worth: 5/10 Only if curious\nThis is a 2D pinball game normally priced at $4.99 on the Epic Games Store. It is best suited for casual players looking for a simple arcade experience. There are no ratings available, so this verdict is based on the description only.",
+    "worth": "$4.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 413,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3878": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game.",
+    "ends": "2026-12-22 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b1a0b99b867e.jpg",
+    "platforms": "PC",
+    "ratings": null,
+    "title": "TTPK (Stove) Giveaway",
+    "url": "https://www.gamerpower.com/open/ttpk-stove-giveaway",
+    "verdict": "Worth: 5/10 Only if curious\nThis is a 2D vertical pixel-art rhythm action game normally priced at $2.99. It should appeal to fans of indie rhythm games looking for a quick challenge. With no ratings provided, this verdict is based on the description only.",
+    "worth": "$2.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 414,
      "mode": "rich"
     }
    ]
