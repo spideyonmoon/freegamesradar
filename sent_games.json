@@ -2486,60 +2486,15 @@
   },
   "3869": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Grab Strange Antiquities for free on the Epic Games Store this week! A cozy 2D simulation game where you become the custodian of a shop filled with mysterious antiquities. Don't miss it!",
-    "ends": "2026-12-10 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg",
-    "platforms": "PC, Epic Games Store",
-    "ratings": {
-     "genres": [
-      "Adventure",
-      "Casual",
-      "Indie",
-      "Simulation"
-     ],
-     "metacritic": 81,
-     "name": "Strange Antiquities",
-     "released": "Sep 17, 2025",
-     "url": "https://store.steampowered.com/app/2885870/"
-    },
-    "title": "Strange Antiquities (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
-    "verdict": "Worth: 8/10. Great cozy game.\nA cozy 2D simulation game where you manage a shop of mysterious antiquities. Fans of casual indie adventures and shop sims will enjoy this relaxing experience. It holds a strong 81 Metacritic score, making it well worth your time.",
-    "worth": "$17.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 407,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3870": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Hidden around the World (Mobile version) is free until December 10 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
-    "ends": "2026-12-10 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b119473de1d9.jpg",
-    "platforms": "Android, iOS",
-    "ratings": null,
-    "title": "Hidden around the World (Mobile) Giveaway",
-    "url": "https://www.gamerpower.com/open/hidden-around-the-world-mobile-giveaway",
-    "verdict": "Worth: 5/10 Only if curious\nThis mobile hidden object game normally costs $2.99 and is free on the Epic Games Store app until December 10. You will search for items across various global locations. Since there are no ratings available, this verdict is based on the description only and whether you enjoy casual puzzle games.",
-    "worth": "$2.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 408,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3873": {
    "attempts": 1,
@@ -2652,6 +2607,52 @@
     {
      "chat": "@freegamesradarhq",
      "message_id": 414,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3879": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Set sail into this giveaway and grab Skull and Bones Deluxe Edition for FREE on the Epic Games Store! Skull and Bones Deluxe Edition is a popular open-world pirate action RPG from Ubisoft! Don´t miss it!",
+    "ends": "2026-12-17 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": null,
+    "title": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
+    "verdict": "Worth: 7/10 - Worth a look\nThis is a free open-world pirate action RPG from Ubisoft where you set sail and experience naval combat. You can explore the seas and build your pirate infamy. As there are no ratings provided, this verdict is based on the description only and its zero price.",
+    "worth": "$39.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 415,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3880": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Horn (Mobile version) is free until December 17 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
+    "ends": "2026-12-17 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b1ad107b29d4.jpg",
+    "platforms": "Android, iOS",
+    "ratings": null,
+    "title": "Horn (Mobile) Giveaway",
+    "url": "https://www.gamerpower.com/open/horn-mobile-giveaway",
+    "verdict": "Worth: 5/10 Only if curious\nThis is a free mobile game offer available through the Epic Games Store app on Android and iOS devices. Because there are no ratings provided and limited details, this verdict is based on the description only. It is worth claiming if you want something new to play on your phone or tablet and it is available in your region.",
+    "worth": "N/A"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 416,
      "mode": "rich"
     }
    ]
