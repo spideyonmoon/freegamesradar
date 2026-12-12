@@ -8,43 +8,49 @@
   },
   "1302": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
-    "ends": "2026-12-11 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/61b24798b4c85.jpg",
-    "platforms": "PC, Steam",
-    "ratings": {
-     "genres": [
-      "Action"
-     ],
-     "metacritic": 79,
-     "name": "Call of Juarez: Gunslinger",
-     "released": "May 22, 2013",
-     "steam_label": "Overwhelmingly Positive",
-     "steam_pct": 95,
-     "steam_reviews": 21190,
-     "url": "https://store.steampowered.com/app/204450/"
-    },
-    "title": "Call of Juarez: Gunslinger (Steam) Giveaway",
-    "url": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
-    "verdict": "Worth: 9/10 Absolute must play\nThis is a fast-paced arcade shooter set in stunning Western landscapes with intense action. Fans of stylish first-person action will love it. With a 79 Metacritic score and an Overwhelmingly Positive 95 percent rating across over 21,000 Steam reviews, it is definitely worth your time.",
-    "worth": "$14.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 411,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "1329": {
    "attempts": 0,
    "expired": false,
    "pending": [],
    "posts": []
+  },
+  "1482": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
+    "ends": "2027-01-05 23:59:59",
+    "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
+    "platforms": "PC, Itch.io, DRM-Free",
+    "ratings": {
+     "genres": [
+      "Action",
+      "Indie"
+     ],
+     "name": "Will Glow the Wisp",
+     "released": "Sep 15, 2017",
+     "steam_label": "Positive",
+     "steam_pct": 86,
+     "steam_reviews": 37,
+     "url": "https://store.steampowered.com/app/640890/"
+    },
+    "title": "Will Glow the Wisp (itchio) Giveaway",
+    "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
+    "verdict": "Worth: 6/10 - Worth a look\nThis is a minimalist indie action platformer featuring lots of particles and bullets. With an 86 percent positive rating across 37 Steam reviews, it has been received well by the few who played it. It is an easy DRM-free claim on Itch.io for anyone who enjoys dodging bullets in fast-paced platformers.",
+    "worth": "$2.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 417,
+     "mode": "rich"
+    }
+   ]
   },
   "1604": {
    "attempts": 0,
