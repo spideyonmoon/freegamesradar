@@ -2504,49 +2504,15 @@
   },
   "3873": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter.",
-    "ends": "2026-12-14 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg",
-    "platforms": "PC, Epic Games Store",
-    "ratings": null,
-    "title": "Julai (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
-    "verdict": "Worth: 5/10 - Only if curious\nJulai is an indie 3d sci-fi shooter available on the Epic Games Store. Since there are no user or critic ratings available, this verdict is based on the description only. It might be worth a look for fans of indie sci-fi shooters who want a quick, zero-cost action fix.",
-    "worth": "$8.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 409,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3874": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Download Zi for free on Epic Games Store! Zi is a 3d casual battle tank shooter with physics and a map editor.",
-    "ends": "2026-12-14 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg",
-    "platforms": "PC, Epic Games Store",
-    "ratings": null,
-    "title": "Zi (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
-    "verdict": "Worth: 5/10 - Only if curious\nThis is a 3D casual battle tank shooter featuring physics and a map editor. Fans of simple arcade tank combat and custom map creation might want to check it out. There are no user ratings available, so this verdict is based on the description only.",
-    "worth": "$8.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 410,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3876": {
    "attempts": 1,
@@ -2659,6 +2625,41 @@
     {
      "chat": "@freegamesradarhq",
      "message_id": 416,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3886": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Hop into something adorable! Bunnyhop is a cozy little side-scrolling adventure set in Cloverbell Valley, where you'll bounce through all four changing seasons gathering fresh veggies and rescuing your bunny buddies. And right now you can grab it free to keep on the Epic Games Store until Decembe...",
+    "ends": "2026-12-31 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": {
+     "genres": [
+      "Adventure",
+      "Casual",
+      "Indie"
+     ],
+     "name": "Bunny Hop",
+     "released": "Dec 29, 2020",
+     "steam_label": "Positive",
+     "steam_pct": 94,
+     "steam_reviews": 17,
+     "url": "https://store.steampowered.com/app/1410070/"
+    },
+    "title": "Bunnyhop (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
+    "verdict": "Worth: 7/10 - Cozy and cute.\nThis is a casual side-scrolling adventure where you bounce through the seasons gathering veggies and rescuing bunnies. Fans of relaxing, lighthearted indie games will enjoy this short experience. The verdict is based on a 94 percent positive rating on Steam from a small number of reviews.",
+    "worth": "$4.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 418,
      "mode": "rich"
     }
    ]
