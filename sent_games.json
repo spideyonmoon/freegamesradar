@@ -2585,49 +2585,15 @@
   },
   "3879": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Set sail into this giveaway and grab Skull and Bones Deluxe Edition for FREE on the Epic Games Store! Skull and Bones Deluxe Edition is a popular open-world pirate action RPG from Ubisoft! Don´t miss it!",
-    "ends": "2026-12-17 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg",
-    "platforms": "PC, Epic Games Store",
-    "ratings": null,
-    "title": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
-    "verdict": "Worth: 7/10 - Worth a look\nThis is a free open-world pirate action RPG from Ubisoft where you set sail and experience naval combat. You can explore the seas and build your pirate infamy. As there are no ratings provided, this verdict is based on the description only and its zero price.",
-    "worth": "$39.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 415,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3880": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Horn (Mobile version) is free until December 17 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
-    "ends": "2026-12-17 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b1ad107b29d4.jpg",
-    "platforms": "Android, iOS",
-    "ratings": null,
-    "title": "Horn (Mobile) Giveaway",
-    "url": "https://www.gamerpower.com/open/horn-mobile-giveaway",
-    "verdict": "Worth: 5/10 Only if curious\nThis is a free mobile game offer available through the Epic Games Store app on Android and iOS devices. Because there are no ratings provided and limited details, this verdict is based on the description only. It is worth claiming if you want something new to play on your phone or tablet and it is available in your region.",
-    "worth": "N/A"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 416,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3886": {
    "attempts": 1,
@@ -2683,6 +2649,66 @@
     {
      "chat": "@freegamesradarhq",
      "message_id": 419,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3888": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Pack your bags for the desert, Builder! My Time at Sandrock is free to keep on the Epic Games Store for just 24 hours as part of the holiday mystery games, so do not sleep on this one! My Time at Sandrock is sequel to My Time at Portia. Gather resources, craft machines, grow crops, befriend the l...",
+    "ends": "2026-12-18 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b24080c80934.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": {
+     "genres": [
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG"
+     ],
+     "metacritic": 80,
+     "name": "My Time at Sandrock",
+     "released": "Nov 2, 2023",
+     "steam_label": "Very Positive",
+     "steam_pct": 88,
+     "steam_reviews": 24383,
+     "url": "https://store.steampowered.com/app/1084600/"
+    },
+    "title": "My Time at Sandrock (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
+    "verdict": "Worth: 10/10 Must-claim holiday gift\nThis cozy life-sim RPG lets you gather resources, craft machines, and befriend locals in a desert town. It is a well-received sequel backed by an 88 percent positive Steam rating and an 80 Metacritic score. Since it normally costs 39.99 dollars and is free for just 24 hours, it is definitely worth your time.",
+    "worth": "$39.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 420,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3889": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "The Dark Meadow is free until December 24 on the Epic Games Store App for Android and iOS. Explore the ruins of Montclair Hospital with a crossbow and sword in this dark fairytale game from Phosphor Games. Note: May not be available in all regions.",
+    "ends": "2026-12-24 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg",
+    "platforms": "Epic Games Store, Android, iOS",
+    "ratings": null,
+    "title": "The Dark Meadow (Mobile) Giveaway",
+    "url": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway",
+    "verdict": "Worth: 5/10 - Only if curious\nExplore the ruins of Montclair Hospital using a crossbow and sword in this dark fairytale mobile game. Since there are no ratings available, this verdict is based on the description only. It is free to claim on the Epic Games Store app for Android and iOS until December 24.",
+    "worth": "$5.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 421,
      "mode": "rich"
     }
    ]
