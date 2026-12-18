@@ -2754,6 +2754,65 @@
     }
    ]
   },
+  "3895": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "PlateUp! is today's Epic holiday mystery game, and it's free to keep on the Epic Games Store for the next 24 hours. Run a restaurant solo or with up to three friends..",
+    "ends": "2026-12-19 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b255922cf6b2.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": {
+     "genres": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Strategy"
+     ],
+     "name": "PlateUp!",
+     "released": "Aug 4, 2022",
+     "steam_label": "Very Positive",
+     "steam_pct": 94,
+     "steam_reviews": 19577,
+     "url": "https://store.steampowered.com/app/1599600/"
+    },
+    "title": "PlateUp! (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
+    "verdict": "Worth: 9/10 - Must claim.\nThis is a chaotic restaurant management game you can tackle solo or in co-op with up to three friends. It mixes action and casual strategy, making it a fantastic pick for group game nights. With an overwhelming 94% positive rating from nearly 20,000 Steam reviews, it is definitely worth your time.",
+    "worth": "$19.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 424,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3896": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from poncle, with online and split-screen chaos.",
+    "ends": "2026-12-20 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
+    "platforms": "PC, Steam",
+    "ratings": null,
+    "title": "Vampire Party (Steam) Giveaway",
+    "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
+    "verdict": "Worth: 8/10 Fun party chaos\nFrom the creators of Vampire Survivors, this surreal 4-player party game lets you throw rocks at each other online or in split-screen. There are no user ratings available, so this verdict is based on the description only. Since it is free to keep, it is well worth grabbing for a quick, chaotic game night with friends.",
+    "worth": "$1.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 425,
+     "mode": "rich"
+    }
+   ]
+  },
   "392": {
    "attempts": 0,
    "expired": false,
