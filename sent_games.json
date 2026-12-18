@@ -136,6 +136,43 @@
    "pending": [],
    "posts": []
   },
+  "2994": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Let’s explore space! Fanatical is back with another cool Steam giveaway! Claim free Steam keys for Breathedge! Breathedge is an engaging space survival adventure game that lets you craft tools, pilot vehicles, and even take control of space stations. Check it out!",
+    "ends": "2026-12-19 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6747512096284.jpg",
+    "platforms": "PC, Steam",
+    "ratings": {
+     "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Simulation"
+     ],
+     "metacritic": 71,
+     "name": "Breathedge",
+     "released": "Feb 25, 2021",
+     "steam_label": "Very Positive",
+     "steam_pct": 82,
+     "steam_reviews": 15019,
+     "url": "https://store.steampowered.com/app/738520/"
+    },
+    "title": "Breathedge (Steam) Key Giveaway",
+    "url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
+    "verdict": "Worth: 8/10 Claim it\nBreathedge is a space survival adventure where you craft tools, pilot vehicles, and take control of space stations. Ratings back it up: 82% Very Positive on Steam from over 15,000 reviews, plus a 71 on Metacritic. Survival and crafting fans should grab this one while it's free.",
+    "worth": "$24.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 422,
+     "mode": "rich"
+    }
+   ]
+  },
   "2998": {
    "attempts": 0,
    "expired": false,
@@ -2655,40 +2692,9 @@
   },
   "3888": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Pack your bags for the desert, Builder! My Time at Sandrock is free to keep on the Epic Games Store for just 24 hours as part of the holiday mystery games, so do not sleep on this one! My Time at Sandrock is sequel to My Time at Portia. Gather resources, craft machines, grow crops, befriend the l...",
-    "ends": "2026-12-18 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b24080c80934.jpg",
-    "platforms": "PC, Epic Games Store",
-    "ratings": {
-     "genres": [
-      "Adventure",
-      "Casual",
-      "Indie",
-      "RPG"
-     ],
-     "metacritic": 80,
-     "name": "My Time at Sandrock",
-     "released": "Nov 2, 2023",
-     "steam_label": "Very Positive",
-     "steam_pct": 88,
-     "steam_reviews": 24383,
-     "url": "https://store.steampowered.com/app/1084600/"
-    },
-    "title": "My Time at Sandrock (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
-    "verdict": "Worth: 10/10 Must-claim holiday gift\nThis cozy life-sim RPG lets you gather resources, craft machines, and befriend locals in a desert town. It is a well-received sequel backed by an 88 percent positive Steam rating and an 80 Metacritic score. Since it normally costs 39.99 dollars and is free for just 24 hours, it is definitely worth your time.",
-    "worth": "$39.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 420,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3889": {
    "attempts": 1,
@@ -2709,6 +2715,41 @@
     {
      "chat": "@freegamesradarhq",
      "message_id": 421,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3894": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Build an empire one circle at a time! Circle Empires is free to keep on GOG for a limited time as part of their holiday giveaway. Expand across interconnected circles, plunder loot, recruit creatures and heroes, and crush rival empires in this fast-paced strategy game from Luminous.",
+    "ends": "2026-12-21 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg",
+    "platforms": "PC, GOG",
+    "ratings": {
+     "genres": [
+      "Casual",
+      "Indie",
+      "Strategy"
+     ],
+     "name": "Circle Empires",
+     "released": "Aug 8, 2018",
+     "steam_label": "Very Positive",
+     "steam_pct": 89,
+     "steam_reviews": 3752,
+     "url": "https://store.steampowered.com/app/834740/"
+    },
+    "title": "Circle Empires (GOG) Giveaway",
+    "url": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
+    "verdict": "Worth: 8/10 - Claim it\nCircle Empires is a fast-paced casual strategy game where you expand across interconnected circles, recruit creatures and heroes, and crush rival empires. Steam reviews are Very Positive at 89% from over 3,700 players, so it's a well-liked little time-killer. It's free to keep on GOG, so there's no reason not to grab it.",
+    "worth": "$8.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 423,
      "mode": "rich"
     }
    ]
