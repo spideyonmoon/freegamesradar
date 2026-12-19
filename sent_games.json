@@ -138,40 +138,9 @@
   },
   "2994": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Let’s explore space! Fanatical is back with another cool Steam giveaway! Claim free Steam keys for Breathedge! Breathedge is an engaging space survival adventure game that lets you craft tools, pilot vehicles, and even take control of space stations. Check it out!",
-    "ends": "2026-12-19 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6747512096284.jpg",
-    "platforms": "PC, Steam",
-    "ratings": {
-     "genres": [
-      "Action",
-      "Adventure",
-      "Indie",
-      "Simulation"
-     ],
-     "metacritic": 71,
-     "name": "Breathedge",
-     "released": "Feb 25, 2021",
-     "steam_label": "Very Positive",
-     "steam_pct": 82,
-     "steam_reviews": 15019,
-     "url": "https://store.steampowered.com/app/738520/"
-    },
-    "title": "Breathedge (Steam) Key Giveaway",
-    "url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
-    "verdict": "Worth: 8/10 Claim it\nBreathedge is a space survival adventure where you craft tools, pilot vehicles, and take control of space stations. Ratings back it up: 82% Very Positive on Steam from over 15,000 reviews, plus a 71 on Metacritic. Survival and crafting fans should grab this one while it's free.",
-    "worth": "$24.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 422,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "2998": {
    "attempts": 0,
@@ -2756,39 +2725,9 @@
   },
   "3895": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "PlateUp! is today's Epic holiday mystery game, and it's free to keep on the Epic Games Store for the next 24 hours. Run a restaurant solo or with up to three friends..",
-    "ends": "2026-12-19 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b255922cf6b2.jpg",
-    "platforms": "PC, Epic Games Store",
-    "ratings": {
-     "genres": [
-      "Action",
-      "Casual",
-      "Indie",
-      "Strategy"
-     ],
-     "name": "PlateUp!",
-     "released": "Aug 4, 2022",
-     "steam_label": "Very Positive",
-     "steam_pct": 94,
-     "steam_reviews": 19577,
-     "url": "https://store.steampowered.com/app/1599600/"
-    },
-    "title": "PlateUp! (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
-    "verdict": "Worth: 9/10 - Must claim.\nThis is a chaotic restaurant management game you can tackle solo or in co-op with up to three friends. It mixes action and casual strategy, making it a fantastic pick for group game nights. With an overwhelming 94% positive rating from nearly 20,000 Steam reviews, it is definitely worth your time.",
-    "worth": "$19.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 424,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3896": {
    "attempts": 1,
@@ -2809,6 +2748,76 @@
     {
      "chat": "@freegamesradarhq",
      "message_id": 425,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3898": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "A town that only appears on Halloween night is waiting. Town of illustive is free to keep on STOVE until December 20. Play as Jenet, a transfer student who takes a dare and gets pulled into the town's legends in this mystery puzzle RPG.",
+    "ends": "2026-12-20 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b26a318536cc.jpg",
+    "platforms": "PC",
+    "ratings": {
+     "genres": [
+      "Adventure",
+      "Indie",
+      "RPG"
+     ],
+     "name": "Town of Illustive",
+     "released": "Oct 30, 2023",
+     "steam_label": null,
+     "steam_pct": 100,
+     "steam_reviews": 1,
+     "url": "https://store.steampowered.com/app/2319770/"
+    },
+    "title": "Town of illustive (STOVE) Giveaway",
+    "url": "https://www.gamerpower.com/open/town-of-illustive-stove-giveaway",
+    "verdict": "Worth: 5/10 - Only if curious\nThis mystery puzzle RPG features a transfer student drawn into legends of a town that appears on Halloween night. Since it only has one positive user review on Steam, this verdict is mostly based on the description and it is best suited for fans of indie puzzle adventures who use the STOVE platform.",
+    "worth": "$9.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 426,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3899": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "1000xRESIST is today's Epic mystery game, and it's free to keep for the next 24 hours. You play Watcher, serving the immortal ALLMOTHER in an underground society built after an alien disease wiped out humanity.",
+    "ends": "2026-12-20 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": {
+     "genres": [
+      "Adventure",
+      "Indie"
+     ],
+     "metacritic": 86,
+     "name": "1000xRESIST",
+     "released": "May 9, 2024",
+     "steam_label": "Overwhelmingly Positive",
+     "steam_pct": 96,
+     "steam_reviews": 4280,
+     "url": "https://store.steampowered.com/app/1675830/"
+    },
+    "title": "1000xRESIST (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
+    "verdict": "Worth: 9/10 - Must claim.\nThis is a critically acclaimed indie narrative adventure set in an underground society following an alien pandemic. It is ideal for players who love rich, story-driven sci-fi experiences. With a 96% Overwhelmingly Positive score on Steam and an 86 on Metacritic, it is well worth your time to play.",
+    "worth": "$19.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 427,
      "mode": "rich"
     }
    ]
