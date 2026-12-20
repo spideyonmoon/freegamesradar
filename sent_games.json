@@ -2731,26 +2731,9 @@
   },
   "3896": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from poncle, with online and split-screen chaos.",
-    "ends": "2026-12-20 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
-    "platforms": "PC, Steam",
-    "ratings": null,
-    "title": "Vampire Party (Steam) Giveaway",
-    "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
-    "verdict": "Worth: 8/10 Fun party chaos\nFrom the creators of Vampire Survivors, this surreal 4-player party game lets you throw rocks at each other online or in split-screen. There are no user ratings available, so this verdict is based on the description only. Since it is free to keep, it is well worth grabbing for a quick, chaotic game night with friends.",
-    "worth": "$1.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 425,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3898": {
    "attempts": 1,
@@ -2760,38 +2743,9 @@
   },
   "3899": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "1000xRESIST is today's Epic mystery game, and it's free to keep for the next 24 hours. You play Watcher, serving the immortal ALLMOTHER in an underground society built after an alien disease wiped out humanity.",
-    "ends": "2026-12-20 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg",
-    "platforms": "PC, Epic Games Store",
-    "ratings": {
-     "genres": [
-      "Adventure",
-      "Indie"
-     ],
-     "metacritic": 86,
-     "name": "1000xRESIST",
-     "released": "May 9, 2024",
-     "steam_label": "Overwhelmingly Positive",
-     "steam_pct": 96,
-     "steam_reviews": 4280,
-     "url": "https://store.steampowered.com/app/1675830/"
-    },
-    "title": "1000xRESIST (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
-    "verdict": "Worth: 9/10 - Must claim.\nThis is a critically acclaimed indie narrative adventure set in an underground society following an alien pandemic. It is ideal for players who love rich, story-driven sci-fi experiences. With a 96% Overwhelmingly Positive score on Steam and an 86 on Metacritic, it is well worth your time to play.",
-    "worth": "$19.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 427,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3900": {
    "attempts": 1,
@@ -2823,6 +2777,43 @@
     {
      "chat": "@freegamesradarhq",
      "message_id": 428,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3901": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Running a medieval graveyard sounds peaceful until the bodies start piling up. Graveyard Keeper is free on the Epic Games Store for 24 hours, and it's a management sim where you build up your cemetery, gather resources, craft items and explore dungeons. Don´t miss it!",
+    "ends": "2026-12-21 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b27fc3faeadd.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": {
+     "genres": [
+      "Adventure",
+      "Indie",
+      "RPG",
+      "Simulation"
+     ],
+     "metacritic": 69,
+     "name": "Graveyard Keeper",
+     "released": "Aug 15, 2018",
+     "steam_label": "Very Positive",
+     "steam_pct": 86,
+     "steam_reviews": 40570,
+     "url": "https://store.steampowered.com/app/599140/"
+    },
+    "title": "Graveyard Keeper (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway",
+    "verdict": "Worth: 8/10. Definitely claim it.\nThis is a medieval cemetery management sim packed with crafting, resource gathering, and dungeon crawling. It is a great fit for fans of dark comedy and simulation RPGs who normally enjoy games with deep management loops. Steam players back it up with an 86% Very Positive rating across more than 40,000 reviews, despite a mixed 69 on Metacritic.",
+    "worth": "$19.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 429,
      "mode": "rich"
     }
    ]
