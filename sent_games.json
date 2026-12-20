@@ -2754,38 +2754,9 @@
   },
   "3898": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "A town that only appears on Halloween night is waiting. Town of illustive is free to keep on STOVE until December 20. Play as Jenet, a transfer student who takes a dare and gets pulled into the town's legends in this mystery puzzle RPG.",
-    "ends": "2026-12-20 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b26a318536cc.jpg",
-    "platforms": "PC",
-    "ratings": {
-     "genres": [
-      "Adventure",
-      "Indie",
-      "RPG"
-     ],
-     "name": "Town of Illustive",
-     "released": "Oct 30, 2023",
-     "steam_label": null,
-     "steam_pct": 100,
-     "steam_reviews": 1,
-     "url": "https://store.steampowered.com/app/2319770/"
-    },
-    "title": "Town of illustive (STOVE) Giveaway",
-    "url": "https://www.gamerpower.com/open/town-of-illustive-stove-giveaway",
-    "verdict": "Worth: 5/10 - Only if curious\nThis mystery puzzle RPG features a transfer student drawn into legends of a town that appears on Halloween night. Since it only has one positive user review on Steam, this verdict is mostly based on the description and it is best suited for fans of indie puzzle adventures who use the STOVE platform.",
-    "worth": "$9.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 426,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3899": {
    "attempts": 1,
