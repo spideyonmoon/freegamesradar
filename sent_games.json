@@ -2822,6 +2822,40 @@
     }
    ]
   },
+  "3900": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "The beboks are invading, and you're humanity's last hope. Bebok Invasion is free to keep on the Xbox store right now. Blast through 54 levels of this fast-paced retro shooter, wall-jumping and dashing past waves of mischievous aliens. Xbox Play Anywhere, so it works on PC and Xbox.",
+    "ends": null,
+    "image": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg",
+    "platforms": "PC, Xbox Series X|S, Xbox One",
+    "ratings": {
+     "genres": [
+      "Action",
+      "Indie"
+     ],
+     "name": "Bebok Invasion",
+     "released": "Feb 24, 2023",
+     "steam_label": null,
+     "steam_pct": 100,
+     "steam_reviews": 1,
+     "url": "https://store.steampowered.com/app/2200930/"
+    },
+    "title": "Bebok Invasion (Xbox) Giveaway",
+    "url": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway",
+    "verdict": "Worth: 6/10 Worth a look\nThis is a fast-paced retro indie shooter with wall-jumping, dashing, and 54 levels of alien blasting. Fans of simple 2D action games looking for an Xbox Play Anywhere title to run on PC or console will likely enjoy it. It holds a 100% positive rating on Steam, though that is based on only a single review.",
+    "worth": "$4.49"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 428,
+     "mode": "rich"
+    }
+   ]
+  },
   "392": {
    "attempts": 0,
    "expired": false,
