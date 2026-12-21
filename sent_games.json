@@ -2783,37 +2783,29 @@
   },
   "3901": {
    "attempts": 1,
+   "expired": true,
+   "pending": [],
+   "posts": []
+  },
+  "3902": {
+   "attempts": 1,
    "expired": false,
    "pending": [],
    "post": {
-    "description": "Running a medieval graveyard sounds peaceful until the bodies start piling up. Graveyard Keeper is free on the Epic Games Store for 24 hours, and it's a management sim where you build up your cemetery, gather resources, craft items and explore dungeons. Don´t miss it!",
-    "ends": "2026-12-21 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b27fc3faeadd.jpg",
+    "description": "Mahjong, but make it roguelike! Demonic Mahjong is free on the Epic Games Store for 24 hours, so grab it before tomorrow. Build your hand tile by tile, stack spirit allies and relics and try to outscore the bosses waiting at the end of each run.",
+    "ends": "2026-12-22 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b294df24ad5d.jpg",
     "platforms": "PC, Epic Games Store",
-    "ratings": {
-     "genres": [
-      "Adventure",
-      "Indie",
-      "RPG",
-      "Simulation"
-     ],
-     "metacritic": 69,
-     "name": "Graveyard Keeper",
-     "released": "Aug 15, 2018",
-     "steam_label": "Very Positive",
-     "steam_pct": 86,
-     "steam_reviews": 40570,
-     "url": "https://store.steampowered.com/app/599140/"
-    },
-    "title": "Graveyard Keeper (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway",
-    "verdict": "Worth: 8/10. Definitely claim it.\nThis is a medieval cemetery management sim packed with crafting, resource gathering, and dungeon crawling. It is a great fit for fans of dark comedy and simulation RPGs who normally enjoy games with deep management loops. Steam players back it up with an 86% Very Positive rating across more than 40,000 reviews, despite a mixed 69 on Metacritic.",
-    "worth": "$19.99"
+    "ratings": null,
+    "title": "Demonic Mahjong (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway",
+    "verdict": "Worth: 7/10 Worth a look\nA roguelike Mahjong game where you build hands, stack spirit allies and relics, and face bosses. Fans of puzzle and deckbuilding hybrids may enjoy the short runs. No ratings available, so this verdict is based on the description only.",
+    "worth": "$16.99"
    },
    "posts": [
     {
      "chat": "@freegamesradarhq",
-     "message_id": 429,
+     "message_id": 430,
      "mode": "rich"
     }
    ]
