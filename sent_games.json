@@ -2720,37 +2720,9 @@
   },
   "3900": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "The beboks are invading, and you're humanity's last hope. Bebok Invasion is free to keep on the Xbox store right now. Blast through 54 levels of this fast-paced retro shooter, wall-jumping and dashing past waves of mischievous aliens. Xbox Play Anywhere, so it works on PC and Xbox.",
-    "ends": null,
-    "image": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg",
-    "platforms": "PC, Xbox Series X|S, Xbox One",
-    "ratings": {
-     "genres": [
-      "Action",
-      "Indie"
-     ],
-     "name": "Bebok Invasion",
-     "released": "Feb 24, 2023",
-     "steam_label": null,
-     "steam_pct": 100,
-     "steam_reviews": 1,
-     "url": "https://store.steampowered.com/app/2200930/"
-    },
-    "title": "Bebok Invasion (Xbox) Giveaway",
-    "url": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway",
-    "verdict": "Worth: 6/10 Worth a look\nThis is a fast-paced retro indie shooter with wall-jumping, dashing, and 54 levels of alien blasting. Fans of simple 2D action games looking for an Xbox Play Anywhere title to run on PC or console will likely enjoy it. It holds a 100% positive rating on Steam, though that is based on only a single review.",
-    "worth": "$4.49"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 428,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3901": {
    "attempts": 1,
@@ -2760,23 +2732,42 @@
   },
   "3902": {
    "attempts": 1,
+   "expired": true,
+   "pending": [],
+   "posts": []
+  },
+  "3906": {
+   "attempts": 1,
    "expired": false,
    "pending": [],
    "post": {
-    "description": "Mahjong, but make it roguelike! Demonic Mahjong is free on the Epic Games Store for 24 hours, so grab it before tomorrow. Build your hand tile by tile, stack spirit allies and relics and try to outscore the bosses waiting at the end of each run.",
-    "ends": "2026-12-22 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b294df24ad5d.jpg",
+    "description": "Dungeon Clawler is free on the Epic Games Store for 24 hours, so grab it before the offer ends. Dungeon Clawler is a roguelike deckbuilder built around a claw machine. Fight through dungeons by grabbing your attacks and items with the claw and hoping the machine is feeling generous.",
+    "ends": "2026-12-23 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b2a9f4876bde.jpg",
     "platforms": "PC, Epic Games Store",
-    "ratings": null,
-    "title": "Demonic Mahjong (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway",
-    "verdict": "Worth: 7/10 Worth a look\nA roguelike Mahjong game where you build hands, stack spirit allies and relics, and face bosses. Fans of puzzle and deckbuilding hybrids may enjoy the short runs. No ratings available, so this verdict is based on the description only.",
-    "worth": "$16.99"
+    "ratings": {
+     "genres": [
+      "Action",
+      "Casual",
+      "RPG",
+      "Simulation"
+     ],
+     "name": "Dungeon Clawler",
+     "released": "Apr 30, 2026",
+     "steam_label": "Very Positive",
+     "steam_pct": 90,
+     "steam_reviews": 2581,
+     "url": "https://store.steampowered.com/app/2356780/"
+    },
+    "title": "Dungeon Clawler (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/dungeon-clawler-epic-games-giveaway",
+    "verdict": "Worth: 9/10 - Absolutely claim it\nDungeon Clawler is a roguelike deckbuilder where you fight through dungeons by using a claw machine to grab attacks and items. It holds a very positive 90 percent rating on Steam across over twenty five hundred reviews. Fans of casual strategy and deckbuilders will definitely want to spend their time grabbing this freebie.",
+    "worth": "$14.99"
    },
    "posts": [
     {
      "chat": "@freegamesradarhq",
-     "message_id": 430,
+     "message_id": 431,
      "mode": "rich"
     }
    ]
