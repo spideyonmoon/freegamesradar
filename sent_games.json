@@ -2690,38 +2690,9 @@
   },
   "3894": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Build an empire one circle at a time! Circle Empires is free to keep on GOG for a limited time as part of their holiday giveaway. Expand across interconnected circles, plunder loot, recruit creatures and heroes, and crush rival empires in this fast-paced strategy game from Luminous.",
-    "ends": "2026-12-21 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg",
-    "platforms": "PC, GOG",
-    "ratings": {
-     "genres": [
-      "Casual",
-      "Indie",
-      "Strategy"
-     ],
-     "name": "Circle Empires",
-     "released": "Aug 8, 2018",
-     "steam_label": "Very Positive",
-     "steam_pct": 89,
-     "steam_reviews": 3752,
-     "url": "https://store.steampowered.com/app/834740/"
-    },
-    "title": "Circle Empires (GOG) Giveaway",
-    "url": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
-    "verdict": "Worth: 8/10 - Claim it\nCircle Empires is a fast-paced casual strategy game where you expand across interconnected circles, recruit creatures and heroes, and crush rival empires. Steam reviews are Very Positive at 89% from over 3,700 players, so it's a well-liked little time-killer. It's free to keep on GOG, so there's no reason not to grab it.",
-    "worth": "$8.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 423,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3895": {
    "attempts": 1,
