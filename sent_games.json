@@ -2738,36 +2738,29 @@
   },
   "3906": {
    "attempts": 1,
+   "expired": true,
+   "pending": [],
+   "posts": []
+  },
+  "3907": {
+   "attempts": 1,
    "expired": false,
    "pending": [],
    "post": {
-    "description": "Dungeon Clawler is free on the Epic Games Store for 24 hours, so grab it before the offer ends. Dungeon Clawler is a roguelike deckbuilder built around a claw machine. Fight through dungeons by grabbing your attacks and items with the claw and hoping the machine is feeling generous.",
-    "ends": "2026-12-23 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b2a9f4876bde.jpg",
+    "description": "Fortune Seller is Epic's mystery game for today, and it's free to claim for the next 24 hours. You run a dusty antique shop with a mountain of debt and rent that rises every week. Miss a payment and the shop is done, so every sale counts.",
+    "ends": "2026-12-24 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b2bf0e2338ad.jpg",
     "platforms": "PC, Epic Games Store",
-    "ratings": {
-     "genres": [
-      "Action",
-      "Casual",
-      "RPG",
-      "Simulation"
-     ],
-     "name": "Dungeon Clawler",
-     "released": "Apr 30, 2026",
-     "steam_label": "Very Positive",
-     "steam_pct": 90,
-     "steam_reviews": 2581,
-     "url": "https://store.steampowered.com/app/2356780/"
-    },
-    "title": "Dungeon Clawler (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/dungeon-clawler-epic-games-giveaway",
-    "verdict": "Worth: 9/10 - Absolutely claim it\nDungeon Clawler is a roguelike deckbuilder where you fight through dungeons by using a claw machine to grab attacks and items. It holds a very positive 90 percent rating on Steam across over twenty five hundred reviews. Fans of casual strategy and deckbuilders will definitely want to spend their time grabbing this freebie.",
-    "worth": "$14.99"
+    "ratings": null,
+    "title": "Fortune Seller (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway",
+    "verdict": "Worth: 6/10 Worth a look\nThis management game puts you in charge of a dusty antique shop where you must pay mounting rent and debts to survive. Fans of time-management and shopkeeping sims will enjoy the pressure of making every sale count. Since there are no ratings available, this verdict is based on the description only.",
+    "worth": "$6.99"
    },
    "posts": [
     {
      "chat": "@freegamesradarhq",
-     "message_id": 431,
+     "message_id": 432,
      "mode": "rich"
     }
    ]
