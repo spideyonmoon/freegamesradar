@@ -2650,26 +2650,9 @@
   },
   "3889": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "The Dark Meadow is free until December 24 on the Epic Games Store App for Android and iOS. Explore the ruins of Montclair Hospital with a crossbow and sword in this dark fairytale game from Phosphor Games. Note: May not be available in all regions.",
-    "ends": "2026-12-24 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg",
-    "platforms": "Epic Games Store, Android, iOS",
-    "ratings": null,
-    "title": "The Dark Meadow (Mobile) Giveaway",
-    "url": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway",
-    "verdict": "Worth: 5/10 - Only if curious\nExplore the ruins of Montclair Hospital using a crossbow and sword in this dark fairytale mobile game. Since there are no ratings available, this verdict is based on the description only. It is free to claim on the Epic Games Store app for Android and iOS until December 24.",
-    "worth": "$5.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 421,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3894": {
    "attempts": 1,
@@ -2727,23 +2710,78 @@
   },
   "3907": {
    "attempts": 1,
+   "expired": true,
+   "pending": [],
+   "posts": []
+  },
+  "3908": {
+   "attempts": 1,
    "expired": false,
    "pending": [],
    "post": {
-    "description": "Fortune Seller is Epic's mystery game for today, and it's free to claim for the next 24 hours. You run a dusty antique shop with a mountain of debt and rent that rises every week. Miss a payment and the shop is done, so every sale counts.",
-    "ends": "2026-12-24 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b2bf0e2338ad.jpg",
+    "description": "Sea of Stars: Sunset Edition is free on the Epic Games Store for 24 hours, so grab it and keep it in your library. Sea of Stars: Sunset Edition brings you a turn-based RPG inspired by the classics, following two Children of the Solstice as they combine sun and moon magic against the Fleshmancer's...",
+    "ends": "2026-12-25 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b2d42b0af04d.jpg",
     "platforms": "PC, Epic Games Store",
-    "ratings": null,
-    "title": "Fortune Seller (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway",
-    "verdict": "Worth: 6/10 Worth a look\nThis management game puts you in charge of a dusty antique shop where you must pay mounting rent and debts to survive. Fans of time-management and shopkeeping sims will enjoy the pressure of making every sale count. Since there are no ratings available, this verdict is based on the description only.",
-    "worth": "$6.99"
+    "ratings": {
+     "genres": [
+      "Adventure",
+      "Indie",
+      "RPG"
+     ],
+     "metacritic": 87,
+     "name": "Sea of Stars: Sunset Edition",
+     "released": "Aug 28, 2023",
+     "steam_label": "Very Positive",
+     "steam_pct": 88,
+     "steam_reviews": 12434,
+     "url": "https://store.steampowered.com/app/1244090/"
+    },
+    "title": "Sea of Stars: Sunset Edition (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
+    "verdict": "Worth: 9/10 - Must play RPG\nThis is a classic-inspired turn-based RPG about two heroes wielding sun and moon magic against an evil alchemist. Fans of retro adventures and rich stories will love this acclaimed title. With an 87 on Metacritic and an 88% Very Positive Steam rating, it is easily worth your time.",
+    "worth": "$34.99"
    },
    "posts": [
     {
      "chat": "@freegamesradarhq",
-     "message_id": 432,
+     "message_id": 433,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3909": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Calico is a cozy day-in-the-life sim about rebuilding a cat café. It's free on the Epic Games Store mobile app this week, so claim it before the offer ends. Decorate the café, fill it with cute animals and help the townsfolk with their requests.",
+    "ends": "2026-12-31 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
+    "platforms": "Epic Games Store, Android, iOS",
+    "ratings": {
+     "genres": [
+      "Casual",
+      "Indie",
+      "RPG",
+      "Simulation"
+     ],
+     "name": "Calico",
+     "released": "Dec 15, 2020",
+     "steam_label": "Very Positive",
+     "steam_pct": 88,
+     "steam_reviews": 3247,
+     "url": "https://store.steampowered.com/app/1112890/"
+    },
+    "title": "Calico (Mobile) Giveaway",
+    "url": "https://www.gamerpower.com/open/calico-mobile-giveaway",
+    "verdict": "Worth: 8/10 Claim it\nThis is a cozy casual simulation game about rebuilding and decorating a cat café while befriending cute animals and helping townsfolk. Fans of relaxing day-in-the-life sims will find plenty to enjoy here. Steam players rate it Very Positive at 88%, making it an easy recommendation on mobile.",
+    "worth": "$11.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 434,
      "mode": "rich"
     }
    ]
