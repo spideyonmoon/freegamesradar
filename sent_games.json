@@ -178,6 +178,40 @@
    "pending": [],
    "posts": []
   },
+  "3183": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Are you ready to brake the loop? Score DEATHLOOP for free on Epic Games Store! DEATHLOOP is a popular first person shooter from Arkane Lyon, the studio behind Dishonored.",
+    "ends": "2026-12-26 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": {
+     "genres": [
+      "Action"
+     ],
+     "metacritic": 87,
+     "name": "DEATHLOOP",
+     "released": "Sep 13, 2021",
+     "steam_label": "Mostly Positive",
+     "steam_pct": 77,
+     "steam_reviews": 20032,
+     "url": "https://store.steampowered.com/app/1252330/"
+    },
+    "title": "DEATHLOOP (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
+    "verdict": "Worth: 9/10 - Absolute must-play\nThis first-person action shooter from the creators of Dishonored is a major title normally priced at $59.99. You play an assassin trapped in a time loop, hunting targets across a stylish island. It boasts an 87 Metacritic score and 77 percent positive Steam reviews, making it an incredible freebie well worth your time.",
+    "worth": "$59.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 441,
+     "mode": "rich"
+    }
+   ]
+  },
   "3205": {
    "attempts": 0,
    "expired": false,
@@ -2716,39 +2750,9 @@
   },
   "3908": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Sea of Stars: Sunset Edition is free on the Epic Games Store for 24 hours, so grab it and keep it in your library. Sea of Stars: Sunset Edition brings you a turn-based RPG inspired by the classics, following two Children of the Solstice as they combine sun and moon magic against the Fleshmancer's...",
-    "ends": "2026-12-25 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b2d42b0af04d.jpg",
-    "platforms": "PC, Epic Games Store",
-    "ratings": {
-     "genres": [
-      "Adventure",
-      "Indie",
-      "RPG"
-     ],
-     "metacritic": 87,
-     "name": "Sea of Stars: Sunset Edition",
-     "released": "Aug 28, 2023",
-     "steam_label": "Very Positive",
-     "steam_pct": 88,
-     "steam_reviews": 12434,
-     "url": "https://store.steampowered.com/app/1244090/"
-    },
-    "title": "Sea of Stars: Sunset Edition (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
-    "verdict": "Worth: 9/10 - Must play RPG\nThis is a classic-inspired turn-based RPG about two heroes wielding sun and moon magic against an evil alchemist. Fans of retro adventures and rich stories will love this acclaimed title. With an 87 on Metacritic and an 88% Very Positive Steam rating, it is easily worth your time.",
-    "worth": "$34.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 433,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3909": {
    "attempts": 1,
@@ -2782,6 +2786,156 @@
     {
      "chat": "@freegamesradarhq",
      "message_id": 434,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3910": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Memoria is free on GOG right now, DRM-free to keep. Memoria is a point-and-click fantasy adventure set in The Dark Eye universe, following two heroes separated by 500 years.",
+    "ends": "2026-12-28 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
+    "platforms": "PC, GOG",
+    "ratings": null,
+    "title": "Memoria (GOG) Giveaway",
+    "url": "https://www.gamerpower.com/open/memoria-gog-giveaway",
+    "verdict": "Worth: 7/10 Solid fantasy adventure\nThis point-and-click adventure follows two heroes separated by 500 years in The Dark Eye universe. Fans of classic storytelling and puzzle-solving will enjoy the journey. Since there are no ratings provided, this verdict is based on the description only.",
+    "worth": "$19.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 440,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3911": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Easy as Pi is a tiny puzzle game about... pi, obviously. It's free on itch.io during the winter sale, down from $3.14 because of course it is. A short, silly one to add to the library.",
+    "ends": "2027-01-05 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b2e80da49f74.jpg",
+    "platforms": "PC, Itch.io",
+    "ratings": {
+     "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Racing"
+     ],
+     "name": "Easy as Pi",
+     "released": "Mar 14, 2025",
+     "steam_label": null,
+     "steam_pct": 100,
+     "steam_reviews": 2,
+     "url": "https://store.steampowered.com/app/3536140/"
+    },
+    "title": "Easy as Pi (Itch.io) Giveaway",
+    "url": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway",
+    "verdict": "Worth: 4/10 Only if curious\nThis is a tiny puzzle game about pi, described as a short, silly addition to your library. The verdict is based on the description only, as the available reviews are extremely sparse. Puzzle fans might want to grab it since it is free, but it offers very little substance.",
+    "worth": "$3.14"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 436,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3912": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "What Happened to Squad 7 is a short indie horror mystery about a squad that vanished. It's free on itch.io during the winter sale. Dig into what happened to them — if you dare.",
+    "ends": "2027-01-05 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b2e829d24553.jpg",
+    "platforms": "PC, Itch.io",
+    "ratings": null,
+    "title": "What Happened to Squad 7 (Itch.io) Giveaway",
+    "url": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway",
+    "verdict": "Worth: 5/10 - Worth a look\nThis is a short indie horror mystery about a squad that vanished, where you dig into what happened to them. Fans of brief, suspenseful narrative experiences might enjoy this chilling mystery. The verdict is based on the description only, as there are no user ratings available.",
+    "worth": "$1.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 437,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3913": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Hotdog Killer is exactly as silly as it sounds. It's free on itch.io right now, so grab the full game while the sale lasts. A weird little indie to add to the pile.",
+    "ends": "2027-01-01 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
+    "platforms": "PC, Itch.io",
+    "ratings": {
+     "genres": [
+      "Indie"
+     ],
+     "name": "Hotdog Killer",
+     "released": "Nov 9, 2026",
+     "steam_label": null,
+     "steam_pct": 80,
+     "steam_reviews": 5,
+     "url": "https://store.steampowered.com/app/5157060/"
+    },
+    "title": "Hotdog Killer (Itch.io) Giveaway",
+    "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
+    "verdict": "Worth: 5/10 - Only if curious\nThis silly indie game features a bizarre concept about hotdogs. It has a tiny sample size of five Steam reviews with an 80 percent positive rating, though this verdict is primarily based on the description since it is an Itch.io freebie. It takes no money to claim, but only grab it if you want a weird little time-waster.",
+    "worth": "$3.50"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 439,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3914": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Labyrinthine Dreams is a puzzle adventure through Beth's dreams and nightmares. It's free on itch.io during the winter sale. Work through the mazes and figure out what's haunting her.",
+    "ends": "2027-01-05 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b2e85f969f1b.jpg",
+    "platforms": "PC, Itch.io",
+    "ratings": {
+     "genres": [
+      "Adventure",
+      "Casual",
+      "Indie"
+     ],
+     "name": "Labyrinthine Dreams",
+     "released": "May 26, 2015",
+     "steam_label": "Very Positive",
+     "steam_pct": 80,
+     "steam_reviews": 212,
+     "url": "https://store.steampowered.com/app/278570/"
+    },
+    "title": "Labyrinthine Dreams (Itch.io) Giveaway",
+    "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
+    "verdict": "Worth: 6/10 - Worth a look\nLabyrinthine Dreams is a casual puzzle adventure where you navigate a character's dreams and nightmares to uncover what haunts her. It holds an 80 percent positive rating on Steam from over two hundred reviews. Since it is free to claim on Itch.io, it is a decent time investment for fans of indie puzzle games.",
+    "worth": "$5.00"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 438,
      "mode": "rich"
     }
    ]
