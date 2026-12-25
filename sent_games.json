@@ -2798,6 +2798,42 @@
    "pending": [],
    "posts": []
   },
+  "819": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Score Exit Limbo: Opening for free via IndieGala! Exit Limbo: Opening is a retro side-scrolling beat ’em up with great graphics! Check it out!",
+    "ends": null,
+    "image": "https://www.gamerpower.com/offers/1b/6079878af2b57.jpg",
+    "platforms": "PC, DRM-Free",
+    "ratings": {
+     "genres": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie"
+     ],
+     "name": "Exit Limbo: Opening",
+     "released": "Nov 5, 2020",
+     "steam_label": "Mixed",
+     "steam_pct": 69,
+     "steam_reviews": 36,
+     "url": "https://store.steampowered.com/app/1051900/"
+    },
+    "title": "Exit Limbo: Opening (IndieGala) Giveaway",
+    "url": "https://www.gamerpower.com/open/exit-limbo-opening-pc",
+    "verdict": "Worth: 5/10 Only if curious\nExit Limbo: Opening is a retro side-scrolling beat 'em up with great graphics available for free DRM-free on IndieGala. Fans of classic action and indie brawlers might want to check it out despite the mixed reviews. This verdict is based on the description and available ratings, which show a 69 percent approval score on Steam from a small pool of 36 reviews.",
+    "worth": "$6.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 435,
+     "mode": "rich"
+    }
+   ]
+  },
   "905": {
    "attempts": 0,
    "expired": false,
