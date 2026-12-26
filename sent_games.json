@@ -2940,6 +2940,29 @@
     }
    ]
   },
+  "3915": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Explore a cursed village today! The Seven Enchantments is free on the Epic Games Store through a special developer giveaway. The Seven Enchantments is a first-person folk horror adventure from Revolt Entertainment.",
+    "ends": "2026-12-29 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": null,
+    "title": "The Seven Enchantments (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
+    "verdict": "Worth: 6/10 Claim for folk horror\nThis first-person folk horror adventure from Revolt Entertainment invites players to explore a cursed village. Since there are no ratings available, this verdict is based on the description only and is worth your time if you enjoy spooky exploration.",
+    "worth": "$9.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 442,
+     "mode": "rich"
+    }
+   ]
+  },
   "392": {
    "attempts": 0,
    "expired": false,
