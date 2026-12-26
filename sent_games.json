@@ -180,37 +180,9 @@
   },
   "3183": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Are you ready to brake the loop? Score DEATHLOOP for free on Epic Games Store! DEATHLOOP is a popular first person shooter from Arkane Lyon, the studio behind Dishonored.",
-    "ends": "2026-12-26 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
-    "platforms": "PC, Epic Games Store",
-    "ratings": {
-     "genres": [
-      "Action"
-     ],
-     "metacritic": 87,
-     "name": "DEATHLOOP",
-     "released": "Sep 13, 2021",
-     "steam_label": "Mostly Positive",
-     "steam_pct": 77,
-     "steam_reviews": 20032,
-     "url": "https://store.steampowered.com/app/1252330/"
-    },
-    "title": "DEATHLOOP (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
-    "verdict": "Worth: 9/10 - Absolute must-play\nThis first-person action shooter from the creators of Dishonored is a major title normally priced at $59.99. You play an assassin trapped in a time loop, hunting targets across a stylish island. It boasts an 87 Metacritic score and 77 percent positive Steam reviews, making it an incredible freebie well worth your time.",
-    "worth": "$59.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 441,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3205": {
    "attempts": 0,
@@ -2959,6 +2931,29 @@
     {
      "chat": "@freegamesradarhq",
      "message_id": 442,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3917": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Music is illegal in UNBEATABLE and it's free on the Epic Games Store for 24 hours. You play as Beat on the run with her band hitting notes in rhythm battles and exploring a hand-drawn anime-style world between gigs. Claim it before December 27 and it's yours to keep.",
+    "ends": "2026-12-27 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b2fe5aef27a2.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": null,
+    "title": "UNBEATABLE (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/unbeatable-epic-games-giveaway",
+    "verdict": "Worth: 8/10 Rhythm adventure worth playing\nThis hand-drawn anime-style game combines rhythm battles with exploration in a world where music is illegal. You play as Beat on the run with her band. Verdict is based on the description only since there are no ratings.",
+    "worth": "$27.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 443,
      "mode": "rich"
     }
    ]
