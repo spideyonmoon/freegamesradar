@@ -2764,26 +2764,9 @@
   },
   "3910": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Memoria is free on GOG right now, DRM-free to keep. Memoria is a point-and-click fantasy adventure set in The Dark Eye universe, following two heroes separated by 500 years.",
-    "ends": "2026-12-28 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
-    "platforms": "PC, GOG",
-    "ratings": null,
-    "title": "Memoria (GOG) Giveaway",
-    "url": "https://www.gamerpower.com/open/memoria-gog-giveaway",
-    "verdict": "Worth: 7/10 Solid fantasy adventure\nThis point-and-click adventure follows two heroes separated by 500 years in The Dark Eye universe. Fans of classic storytelling and puzzle-solving will enjoy the journey. Since there are no ratings provided, this verdict is based on the description only.",
-    "worth": "$19.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 440,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3911": {
    "attempts": 1,
@@ -2943,26 +2926,9 @@
   },
   "3918": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Monument Valley 3 is the next chapter of the beautiful puzzle series, and it's free on the Epic Games Store for 24 hours. Guide Noor through impossible architecture and optical-illusion puzzles. Claim it before December 28 and it's yours to keep.",
-    "ends": "2026-12-28 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b313689dea99.jpg",
-    "platforms": "PC, Epic Games Store",
-    "ratings": null,
-    "title": "Monument Valley 3 (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/monument-valley-3-epic-games-giveaway",
-    "verdict": "Worth: 9/10 - Essential puzzle adventure\nThis is the next chapter in the acclaimed puzzle series, where you guide Noor through impossible architecture and optical illusions. Based on the description alone, it is a fantastic atmospheric experience that fans of meditative puzzle games will love. Since it costs nothing, it is definitely worth your time.",
-    "worth": "$14.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 444,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3919": {
    "attempts": 1,
@@ -2992,6 +2958,40 @@
    "expired": false,
    "pending": [],
    "posts": []
+  },
+  "609": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Epic Games Store is back with another giveaway! Claim Alien: Isolation for free and keep it forever on your Epic Games Store library! Alien: Isolation is a single-player survival horror game developed by Creative Assembly.",
+    "ends": "2026-12-29 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": {
+     "genres": [
+      "Action"
+     ],
+     "metacritic": 81,
+     "name": "Alien: Isolation",
+     "released": "Oct 6, 2014",
+     "steam_label": "Very Positive",
+     "steam_pct": 93,
+     "steam_reviews": 49390,
+     "url": "https://store.steampowered.com/app/214490/"
+    },
+    "title": "Alien: Isolation (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
+    "verdict": "Worth: 9/10 - Absolute must play\nThis single-player survival horror game puts you in a terrifying fight for survival against a deadly xenomorph. Fans of suspenseful horror and the iconic franchise will love it. It boasts an impressive 93 percent positive Steam rating and an 81 on Metacritic.",
+    "worth": "$39.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 446,
+     "mode": "rich"
+    }
+   ]
   },
   "722": {
    "attempts": 0,
