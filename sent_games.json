@@ -2959,39 +2959,48 @@
    "pending": [],
    "posts": []
   },
-  "609": {
+  "3920": {
    "attempts": 1,
    "expired": false,
    "pending": [],
    "post": {
-    "description": "Epic Games Store is back with another giveaway! Claim Alien: Isolation for free and keep it forever on your Epic Games Store library! Alien: Isolation is a single-player survival horror game developed by Creative Assembly.",
-    "ends": "2026-12-29 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg",
+    "description": "The Survivalists is a co-op survival adventure from the makers of The Escapists, and it's free on the Epic Games Store for 24 hours. Explore a procedurally generated island, build a base, craft tools and train monkeys to help you survive. Claim it before December 30 and it's yours to keep.",
+    "ends": "2026-12-30 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg",
     "platforms": "PC, Epic Games Store",
     "ratings": {
      "genres": [
-      "Action"
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie"
      ],
-     "metacritic": 81,
-     "name": "Alien: Isolation",
-     "released": "Oct 6, 2014",
-     "steam_label": "Very Positive",
-     "steam_pct": 93,
-     "steam_reviews": 49390,
-     "url": "https://store.steampowered.com/app/214490/"
+     "metacritic": 69,
+     "name": "The Survivalists",
+     "released": "Oct 9, 2020",
+     "steam_label": "Mostly Positive",
+     "steam_pct": 76,
+     "steam_reviews": 8143,
+     "url": "https://store.steampowered.com/app/897450/"
     },
-    "title": "Alien: Isolation (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
-    "verdict": "Worth: 9/10 - Absolute must play\nThis single-player survival horror game puts you in a terrifying fight for survival against a deadly xenomorph. Fans of suspenseful horror and the iconic franchise will love it. It boasts an impressive 93 percent positive Steam rating and an 81 on Metacritic.",
-    "worth": "$39.99"
+    "title": "The Survivalists (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
+    "verdict": "Worth: 8/10 Claim it\nThis is a co-op island survival adventure from the creators of The Escapists, featuring base building, crafting, and monkey training. It will appeal to fans of casual survival games and co-op crafting adventures. Steam reviews are Mostly Positive at 76 percent with over 8,000 ratings, alongside a solid 69 on Metacritic.",
+    "worth": "$24.99"
    },
    "posts": [
     {
      "chat": "@freegamesradarhq",
-     "message_id": 446,
+     "message_id": 447,
      "mode": "rich"
     }
    ]
+  },
+  "609": {
+   "attempts": 1,
+   "expired": true,
+   "pending": [],
+   "posts": []
   },
   "722": {
    "attempts": 0,
