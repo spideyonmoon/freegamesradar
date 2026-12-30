@@ -2944,40 +2944,9 @@
   },
   "3920": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "The Survivalists is a co-op survival adventure from the makers of The Escapists, and it's free on the Epic Games Store for 24 hours. Explore a procedurally generated island, build a base, craft tools and train monkeys to help you survive. Claim it before December 30 and it's yours to keep.",
-    "ends": "2026-12-30 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg",
-    "platforms": "PC, Epic Games Store",
-    "ratings": {
-     "genres": [
-      "Action",
-      "Adventure",
-      "Casual",
-      "Indie"
-     ],
-     "metacritic": 69,
-     "name": "The Survivalists",
-     "released": "Oct 9, 2020",
-     "steam_label": "Mostly Positive",
-     "steam_pct": 76,
-     "steam_reviews": 8143,
-     "url": "https://store.steampowered.com/app/897450/"
-    },
-    "title": "The Survivalists (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
-    "verdict": "Worth: 8/10 Claim it\nThis is a co-op island survival adventure from the creators of The Escapists, featuring base building, crafting, and monkey training. It will appeal to fans of casual survival games and co-op crafting adventures. Steam reviews are Mostly Positive at 76 percent with over 8,000 ratings, alongside a solid 69 on Metacritic.",
-    "worth": "$24.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 447,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3921": {
    "attempts": 1,
@@ -3010,6 +2979,41 @@
     {
      "chat": "@freegamesradarhq",
      "message_id": 448,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3922": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Another Crab's Treasure turns a hermit crab's money trouble into a colourful soulslike adventure under the sea. It's free on the Epic Games Store for 24 hours, so grab it before December 31! As Kril, you'll dodge, parry and whack through a polluted ocean to buy back your home.",
+    "ends": "2026-12-31 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
+    "platforms": "PC, Epic Games Store",
+    "ratings": {
+     "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+     ],
+     "name": "Another Crab's Treasure",
+     "released": "Apr 25, 2024",
+     "steam_label": "Very Positive",
+     "steam_pct": 93,
+     "steam_reviews": 17300,
+     "url": "https://store.steampowered.com/app/1887840/"
+    },
+    "title": "Another Crab's Treasure (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
+    "verdict": "Worth: 9/10 - Absolute must-claim\nThis colorful soulslike adventure has you dodge, parry, and fight through a polluted ocean as a hermit crab. It features strong action and adventure elements set in an underwater world. Backed by a very positive 93 percent rating across over 17,000 Steam reviews, it is definitely worth your time.",
+    "worth": "$29.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 449,
      "mode": "rich"
     }
    ]
