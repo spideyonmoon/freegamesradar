@@ -2979,6 +2979,41 @@
     }
    ]
   },
+  "3921": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Anna's Quest is a hand-drawn point-and-click adventure, and it's free on GOG right now. Anna has a long journey home through a dark fairytale world full of puzzles. Claim it before January 2, 2027 and it's yours to keep, DRM-free.",
+    "ends": "2027-01-02 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b3510a9390fa.jpg",
+    "platforms": "PC, GOG",
+    "ratings": {
+     "genres": [
+      "Adventure",
+      "Indie"
+     ],
+     "metacritic": 74,
+     "name": "Anna's Quest",
+     "released": "Jul 2, 2015",
+     "steam_label": "Very Positive",
+     "steam_pct": 88,
+     "steam_reviews": 1857,
+     "url": "https://store.steampowered.com/app/327220/"
+    },
+    "title": "Anna's Quest (GOG) Giveaway",
+    "url": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
+    "verdict": "Worth: 8/10. Claim it.\nAnna's Quest is a hand-drawn point-and-click adventure set in a dark fairytale world filled with puzzles. Fans of narrative-driven indie adventures will enjoy the journey, especially with its very positive Steam rating of 88 percent and solid 74 Metacritic score. Since it is free to keep, it is well worth your time.",
+    "worth": "$19.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 448,
+     "mode": "rich"
+    }
+   ]
+  },
   "609": {
    "attempts": 1,
    "expired": true,
