@@ -2728,39 +2728,9 @@
   },
   "3909": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Calico is a cozy day-in-the-life sim about rebuilding a cat café. It's free on the Epic Games Store mobile app this week, so claim it before the offer ends. Decorate the café, fill it with cute animals and help the townsfolk with their requests.",
-    "ends": "2026-12-31 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
-    "platforms": "Epic Games Store, Android, iOS",
-    "ratings": {
-     "genres": [
-      "Casual",
-      "Indie",
-      "RPG",
-      "Simulation"
-     ],
-     "name": "Calico",
-     "released": "Dec 15, 2020",
-     "steam_label": "Very Positive",
-     "steam_pct": 88,
-     "steam_reviews": 3247,
-     "url": "https://store.steampowered.com/app/1112890/"
-    },
-    "title": "Calico (Mobile) Giveaway",
-    "url": "https://www.gamerpower.com/open/calico-mobile-giveaway",
-    "verdict": "Worth: 8/10 Claim it\nThis is a cozy casual simulation game about rebuilding and decorating a cat café while befriending cute animals and helping townsfolk. Fans of relaxing day-in-the-life sims will find plenty to enjoy here. Steam players rate it Very Positive at 88%, making it an easy recommendation on mobile.",
-    "worth": "$11.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 434,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3910": {
    "attempts": 1,
@@ -2985,35 +2955,78 @@
   },
   "3922": {
    "attempts": 1,
+   "expired": true,
+   "pending": [],
+   "posts": []
+  },
+  "3923": {
+   "attempts": 1,
    "expired": false,
    "pending": [],
    "post": {
-    "description": "Another Crab's Treasure turns a hermit crab's money trouble into a colourful soulslike adventure under the sea. It's free on the Epic Games Store for 24 hours, so grab it before December 31! As Kril, you'll dodge, parry and whack through a polluted ocean to buy back your home.",
-    "ends": "2026-12-31 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
+    "description": "The heist is back on. PAYDAY 3 is free to keep on the Epic Games Store for a week, so grab your crew and claim it before January 7. Plan the job and pull off co-op robberies with up to three friends, just try not to trip the alarm on your way out.",
+    "ends": "2027-01-07 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b367c9252a53.jpg",
     "platforms": "PC, Epic Games Store",
+    "ratings": {
+     "genres": [
+      "Action",
+      "Adventure",
+      "RPG"
+     ],
+     "metacritic": 66,
+     "name": "PAYDAY 3",
+     "released": "Sep 21, 2023",
+     "steam_label": "Mixed",
+     "steam_pct": 48,
+     "steam_reviews": 52135,
+     "url": "https://store.steampowered.com/app/1272080/"
+    },
+    "title": "PAYDAY 3 (Epic Games) Giveaway",
+    "url": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
+    "verdict": "Worth: 6/10 Worth a look\nThis is a co-op action heist shooter where you plan robberies with up to three friends. It will appeal to fans of team-based crime games. The rating is mixed at 48 percent on Steam with a 66 on Metacritic, making it worth grabbing since it is free.",
+    "worth": "$29.99"
+   },
+   "posts": [
+    {
+     "chat": "@freegamesradarhq",
+     "message_id": 450,
+     "mode": "rich"
+    }
+   ]
+  },
+  "3924": {
+   "attempts": 1,
+   "expired": false,
+   "pending": [],
+   "post": {
+    "description": "Mark of the Deep is a hand-drawn isometric soulslike metroidvania, and the Mobile version is free on the Epic Games Store App right now. Claim it before January 7 and it's yours to keep on mobile.",
+    "ends": "2027-01-07 23:59:00",
+    "image": "https://www.gamerpower.com/offers/1b/6b3683c6f3c55.jpg",
+    "platforms": "Epic Games Store, iOS, Android",
     "ratings": {
      "genres": [
       "Action",
       "Adventure",
       "Indie"
      ],
-     "name": "Another Crab's Treasure",
-     "released": "Apr 25, 2024",
-     "steam_label": "Very Positive",
-     "steam_pct": 93,
-     "steam_reviews": 17300,
-     "url": "https://store.steampowered.com/app/1887840/"
+     "metacritic": 81,
+     "name": "Mark of the Deep",
+     "released": "Jan 24, 2025",
+     "steam_label": "Mostly Positive",
+     "steam_pct": 71,
+     "steam_reviews": 249,
+     "url": "https://store.steampowered.com/app/1933370/"
     },
-    "title": "Another Crab's Treasure (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
-    "verdict": "Worth: 9/10 - Absolute must-claim\nThis colorful soulslike adventure has you dodge, parry, and fight through a polluted ocean as a hermit crab. It features strong action and adventure elements set in an underwater world. Backed by a very positive 93 percent rating across over 17,000 Steam reviews, it is definitely worth your time.",
-    "worth": "$29.99"
+    "title": "Mark of the Deep (Mobile) Giveaway",
+    "url": "https://www.gamerpower.com/open/mark-of-the-deep-mobile-epic-games-giveaway",
+    "verdict": "Worth: 7/10 Worth a look\nThis hand-drawn isometric soulslike metroidvania offers a piratical adventure for action and indie fans. It holds a solid 81 on Metacritic and a mostly positive 71 percent on Steam. Since the mobile version is free to keep on the Epic Games Store, it is worth the time to claim before January 7.",
+    "worth": "$19.99"
    },
    "posts": [
     {
      "chat": "@freegamesradarhq",
-     "message_id": 449,
+     "message_id": 451,
      "mode": "rich"
     }
    ]
