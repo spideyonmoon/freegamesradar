@@ -2447,36 +2447,9 @@
   },
   "3861": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
-    "ends": "2026-12-31 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
-    "platforms": "PC, Itch.io",
-    "ratings": {
-     "genres": [
-      "Indie"
-     ],
-     "name": "Rulebound",
-     "released": "Nov 10, 2026",
-     "steam_label": null,
-     "steam_pct": 100,
-     "steam_reviews": 7,
-     "url": "https://store.steampowered.com/app/5057050/"
-    },
-    "title": "Rulebound (itch.io) Giveaway",
-    "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
-    "verdict": "Worth: 6/10 Worth a look\nThis is a 3D surreal incremental indie game where survival depends on split attention. It has a tiny sample of 7 Steam reviews with a 100 percent positive rating, though this verdict is largely based on the description since review volume is so low. Fans of experimental incremental games may want to spend the time claiming it.",
-    "worth": "$6.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 402,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3862": {
    "attempts": 1,
@@ -2592,38 +2565,9 @@
   },
   "3886": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Hop into something adorable! Bunnyhop is a cozy little side-scrolling adventure set in Cloverbell Valley, where you'll bounce through all four changing seasons gathering fresh veggies and rescuing your bunny buddies. And right now you can grab it free to keep on the Epic Games Store until Decembe...",
-    "ends": "2026-12-31 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
-    "platforms": "PC, Epic Games Store",
-    "ratings": {
-     "genres": [
-      "Adventure",
-      "Casual",
-      "Indie"
-     ],
-     "name": "Bunny Hop",
-     "released": "Dec 29, 2020",
-     "steam_label": "Positive",
-     "steam_pct": 94,
-     "steam_reviews": 17,
-     "url": "https://store.steampowered.com/app/1410070/"
-    },
-    "title": "Bunnyhop (Epic Games) Giveaway",
-    "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
-    "verdict": "Worth: 7/10 - Cozy and cute.\nThis is a casual side-scrolling adventure where you bounce through the seasons gathering veggies and rescuing bunnies. Fans of relaxing, lighthearted indie games will enjoy this short experience. The verdict is based on a 94 percent positive rating on Steam from a small number of reviews.",
-    "worth": "$4.99"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 418,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3887": {
    "attempts": 1,
