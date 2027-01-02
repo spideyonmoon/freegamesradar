@@ -2743,36 +2743,9 @@
   },
   "3913": {
    "attempts": 1,
-   "expired": false,
+   "expired": true,
    "pending": [],
-   "post": {
-    "description": "Hotdog Killer is exactly as silly as it sounds. It's free on itch.io right now, so grab the full game while the sale lasts. A weird little indie to add to the pile.",
-    "ends": "2027-01-01 23:59:00",
-    "image": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
-    "platforms": "PC, Itch.io",
-    "ratings": {
-     "genres": [
-      "Indie"
-     ],
-     "name": "Hotdog Killer",
-     "released": "Nov 9, 2026",
-     "steam_label": null,
-     "steam_pct": 80,
-     "steam_reviews": 5,
-     "url": "https://store.steampowered.com/app/5157060/"
-    },
-    "title": "Hotdog Killer (Itch.io) Giveaway",
-    "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
-    "verdict": "Worth: 5/10 - Only if curious\nThis silly indie game features a bizarre concept about hotdogs. It has a tiny sample size of five Steam reviews with an 80 percent positive rating, though this verdict is primarily based on the description since it is an Itch.io freebie. It takes no money to claim, but only grab it if you want a weird little time-waster.",
-    "worth": "$3.50"
-   },
-   "posts": [
-    {
-     "chat": "@freegamesradarhq",
-     "message_id": 439,
-     "mode": "rich"
-    }
-   ]
+   "posts": []
   },
   "3914": {
    "attempts": 1,
